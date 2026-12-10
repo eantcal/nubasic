@@ -5,7 +5,7 @@ nuBASIC is an open-source project maintained in the
 
 ## Signed artifacts
 
-When SignPath signing is enabled, signing requests will cover only nuBASIC
+When signing is enabled, signing requests will cover only nuBASIC
 artifacts produced from this repository by the project's GitHub Actions
 workflows. Each release signing request must be approved manually.
 
