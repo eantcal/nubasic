@@ -5,7 +5,7 @@ through the `Ray*` runtime API.
 
 Current upstream reference:
 
-- Repository: `C:\repo\nurcade`
+- Repository: `nurcade`
 - Commit: `e7aec8272e71b07bdae27baf98f6b1338c922dc1`
 - Commit summary: `Fix sprite corner collision near doors`
 
