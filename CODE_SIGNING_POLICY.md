@@ -3,9 +3,6 @@
 nuBASIC is an open-source project maintained in the
 [`eantcal/nubasic`](https://github.com/eantcal/nubasic) repository.
 
-Free code signing provided by [SignPath.io](https://signpath.io/), certificate
-by [SignPath Foundation](https://signpath.org/).
-
 ## Signed artifacts
 
 When SignPath signing is enabled, signing requests will cover only nuBASIC
